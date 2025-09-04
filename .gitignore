@@ -1,66 +1,6 @@
-# Ignore backend dependencies
 /backend/node_modules
-
-# Ignore frontend dependencies
 /frontend/node_modules
 
-# Ignore log files
 /backend/logs.txt
-
-# Ignore local database file
 /backend/db.json
-
-# Ignore build output from frontend
 /frontend/dist
-
-
-### 2. Create a `README.md` File
-
-Your recruiter wants a `README.md` file in the main directory. This file explains what your project is.
-
-1.  In your main project folder (`221FA18028`), create a new file named **`README.md`**.
-2.  Add some basic information about your project. Here is a good template you can use:
-
-
-http://googleusercontent.com/immersive_entry_chip/0
-
-### 3. Step-by-Step Guide to Push to GitHub
-
-Now you are ready to upload your code. Follow these commands in your terminal.
-
-1.  **Open a terminal** and navigate to your main project folder.
-    ```bash
-    cd C:\Users\DELL\Desktop\221FA18028
-    
-2.  **Initialize Git:** This turns your folder into a Git repository.
-    ```bash
-    git init
-    
-3.  **Add all your files:** This stages your files for the first "snapshot" (commit). The `.gitignore` file will automatically prevent the ignored files from being added.
-    ```bash
-    git add .
-    
-4.  **Commit your files:** This saves the snapshot of your project.
-    ```bash
-    git commit -m "Initial commit: Project setup with backend and frontend"
-    
-5.  **Go to GitHub and Create a New Repository:**
-    * Open your web browser and go to [GitHub](https://github.com).
-    * Click the "+" icon in the top right and select **"New repository"**.
-    * For the "Repository name," use the format requested: **`221FA18028_URL-Shortener-App`** (or whatever the contest name is).
-    * Make sure the repository is set to **Public**.
-    * **Do NOT** check the box to "Add a README file" or "Add .gitignore." You have already created these yourself.
-    * Click **"Create repository"**.
-    
-6.  **Push Your Code to GitHub:**
-    * After creating the repository, GitHub will show you a page with some commands. Copy the commands from the section "...or push an existing repository from the command line."
-    * They will look like this (use the URL from your own repository page):
-
-    ```bash
-    git remote add origin https://github.com/your-username/221FA18028_URL-Shortener-App.git
-    git branch -M main
-    git push -u origin main
-    
-    Paste these commands into your terminal and press Enter. It might ask you to log in to GitHub.
-
-That's it! Your code will be uploaded to GitHub with the exact file structure the recruiter wants.
